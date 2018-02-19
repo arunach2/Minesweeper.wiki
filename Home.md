@@ -1,0 +1,7 @@
+Welcome to the Minesweeper wiki!
+
+Just go give a bit of background, this is the first personal project I worked on before starting my CS degree at Depaul (about a year ago). The purpose of me doing this project was to work on something meaningful using Python. I knew that in order to make this project somewhat practical I had to incorporate the use of database connection, so that all the data (player information, game data, etc.) could be stored.
+
+Although it a functioning program there is a lot of room for improvement. The code itself is not very modular and organized. Everything runs in exactly one file, and code should be better structured into particular functions. I will be improving this code in the future in order to enhance readability and algorithmic performance.
+
+The Minesweeper.py file is a program that when executed, will ask the user for login information. If the user is in the system, it will move on to the game. If not, more information will be requested from the user. Once a user has been full established, he is entered into the database. The game will then start. Once the game is finished, whether win or lose, the data of the game (difficult, time, etc.) will be entered into the database.
