@@ -1,6 +1,6 @@
 Welcome to the Minesweeper wiki!
 
-Just go give a bit of background, this is the first personal project I worked on before starting my CS degree at Depaul (about a year ago). The purpose of me doing this project was to work on something meaningful using Python. I knew that in order to make this project somewhat practical I had to incorporate the use of database connection, so that all the data (player information, game data, etc.) could be stored.
+Just to give a bit of background, this is the first personal project I worked on before starting my CS degree at Depaul (about a year ago). The purpose of me doing this project was to work on something meaningful using Python. I knew that in order to make this project somewhat practical I had to incorporate the use of database connection, so that all the data (player information, game data, etc.) could be stored.
 
 Although it a functioning program there is a lot of room for improvement. The code itself is not very modular and organized. Everything runs in exactly one file, and code should be better structured into particular functions. I will be improving this code in the future in order to enhance readability and algorithmic performance.
 
